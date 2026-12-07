@@ -1,0 +1,19 @@
+{
+  "name": "Sinan and Adhithya Dream World",
+  "short_name": "S ❤️ A",
+  "description": "Our Love, Wedding and Dream World",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff5f8",
+  "theme_color": "#35172c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#35172c">
+<meta name="description" content="Sinan and Adhithya - Our Dream World">
+<title>Sinan × Adhithya | Our Dream World</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<!-- FIRST PAGE: MARRIAGE QUESTION -->
+<div class="proposal" id="proposal">
+    <div class="proposal-card">
+        <div class="proposal-heart">♥</div>
+
+        <p class="eyebrow">A QUESTION FROM SINAN</p>
+
+        <h1>Dear Adhithya ❤️</h1>
+
+        <p class="proposal-message">
+            I have something special to ask you.
+            A question that comes straight from my heart.
+        </p>
+
+        <h2>Will You Marry Me?</h2>
+
+        <p class="proposal-small">
+            Are you interested in starting this beautiful journey together?
+        </p>
+
+        <button class="answer yes" id="yesButton">
+            ♥ YES, I WOULD LOVE TO
+        </button>
+
+        <button class="answer no" id="noButton">
+            NO, THANK YOU
+        </button>
+
+        <p class="respect">
+            Whatever your answer is, I will always respect your decision.
+        </p>
+    </div>
+</div>
+
+<!-- NO PAGE -->
+<div id="noPage" class="no-page hidden">
+    <div class="no-card">
+        <div class="proposal-heart">💗</div>
+
+        <h1>Thank You, Adhithya</h1>
+
+        <h2>Your Choice Matters.</h2>
+
+        <p>
+            Thank you for being honest with me.
+            I respect your feelings and your decision.
+            You deserve happiness, always.
+        </p>
+
+        <p class="signature">With respect, Sinan ❤️</p>
+    </div>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="mainWebsite" class="hidden">
+
+<header class="navbar">
+    <a class="brand" href="#home">S <span>♥</span> A</a>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#love">Love</a>
+        <a href="#movies">Movies</a>
+        <a href="#wedding">Wedding</a>
+        <a href="#travel">Travel</a>
+        <a href="#polls">Polls</a>
+    </nav>
+</header>
+
+<!-- 01 HERO -->
+<section class="hero section" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+        <span class="eyebrow">WELCOME TO OUR LITTLE UNIVERSE</span>
+        <h1>Sinan <span>♥</span> Adhithya</h1>
+        <h2>A Thousand Dreams. One Beautiful Journey.</h2>
+        <p>
+            A world of love, movies, weddings, adventures
+            and all the little things that make life beautiful.
+        </p>
+        <a href="#love" class="primary-btn">Explore Our World ↓</a>
+    </div>
+    <div class="scroll-indicator">SCROLL TO DISCOVER ↓</div>
+</section>
+
+<!-- 02 LOVE STORY -->
+<section class="section love-section" id="love">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 01</span>
+        <h2>Our Beautiful Love Story</h2>
+        <p>Every beautiful story has its own magic.</p>
+    </div>
+    <div class="story-grid">
+        <article class="story-card reveal">
+            <span>🌸</span>
+            <h3>A Beautiful Beginning</h3>
+            <p>Every journey starts with a little moment.</p>
+        </article>
+        <article class="story-card reveal">
+            <span>💌</span>
+            <h3>Little Conversations</h3>
+            <p>Simple talks that make the day special.</p>
+        </article>
+        <article class="story-card reveal">
+            <span>🌙</span>
+            <h3>Our Special Moments</h3>
+            <p>Memories worth keeping forever.</p>
+        </article>
+        <article class="story-card reveal">
+            <span>💍</span>
+            <h3>A Possible Future</h3>
+            <p>A future we can dream about together.</p>
+        </article>
+    </div>
+</section>
+
+<!-- 03 MOVIE WORLD -->
+<section class="section dark-section" id="movies">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 02</span>
+        <h2>Our Movie Universe 🎬</h2>
+        <p>What kind of movies would you love to watch together?</p>
+    </div>
+    <div class="choice-grid" id="movieGrid"></div>
+</section>
+
+<!-- 04 DATE IDEAS -->
+<section class="section" id="dates">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 03</span>
+        <h2>Our Dream Dates</h2>
+        <p>Choose the moments that make you happy.</p>
+    </div>
+    <div class="choice-grid" id="dateGrid"></div>
+</section>
+
+<!-- 05 WEDDING WORLD -->
+<section class="section wedding-section" id="wedding">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 04</span>
+        <h2>Our Dream Wedding 💍</h2>
+        <p>Which wedding style do you imagine?</p>
+    </div>
+    <div class="choice-grid" id="weddingGrid"></div>
+</section>
+
+<!-- 06 BRIDAL STYLE -->
+<section class="section" id="bridal">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 05</span>
+        <h2>Bridal Fashion Dreams</h2>
+        <p>Wedding outfit inspirations.</p>
+    </div>
+    <div class="choice-grid" id="bridalGrid"></div>
+</section>
+
+<!-- 07 GROOM STYLE -->
+<section class="section dark-section" id="groom">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 06</span>
+        <h2>Groom Fashion Dreams</h2>
+        <p>Which style should Sinan wear?</p>
+    </div>
+    <div class="choice-grid" id="groomGrid"></div>
+</section>
+
+<!-- 08 WEDDING DECOR -->
+<section class="section" id="decor">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 07</span>
+        <h2>Wedding Decoration Dreams</h2>
+        <p>Let's imagine a beautiful celebration.</p>
+    </div>
+    <div class="choice-grid" id="decorGrid"></div>
+</section>
+
+<!-- 09 PHOTOGRAPHY -->
+<section class="section photo-section" id="photography">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 08</span>
+        <h2>Our Wedding Memories</h2>
+        <p>Which photography style do you love?</p>
+    </div>
+    <div class="choice-grid" id="photoGrid"></div>
+</section>
+
+<!-- 10 TRAVEL -->
+<section class="section travel-section" id="travel">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 09</span>
+        <h2>Explore India Together ✈️</h2>
+        <p>100+ destination experiences can grow in this world.</p>
+    </div>
+    <div class="travel-grid" id="travelGrid"></div>
+</section>
+
+<!-- 11 HONEYMOON -->
+<section class="section dark-section" id="honeymoon">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 10</span>
+        <h2>Our Honeymoon Dreams</h2>
+        <p>Where would you love to go?</p>
+    </div>
+    <div class="choice-grid" id="honeymoonGrid"></div>
+</section>
+
+<!-- 12 DREAM HOME -->
+<section class="section" id="homeDream">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 11</span>
+        <h2>Our Dream Home 🏡</h2>
+        <p>Imagine the place we could call home.</p>
+    </div>
+    <div class="choice-grid" id="homeGrid"></div>
+</section>
+
+<!-- 13 HOME INTERIORS -->
+<section class="section" id="interior">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 12</span>
+        <h2>Dream Home Interiors</h2>
+        <p>Choose your favourite home atmosphere.</p>
+    </div>
+    <div class="choice-grid" id="interiorGrid"></div>
+</section>
+
+<!-- 14 FOOD -->
+<section class="section food-section" id="food">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 13</span>
+        <h2>Food & Cooking Together 🍳</h2>
+        <p>What should we cook and eat together?</p>
+    </div>
+    <div class="choice-grid" id="foodGrid"></div>
+</section>
+
+<!-- 15 LIFESTYLE -->
+<section class="section dark-section" id="lifestyle">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 14</span>
+        <h2>Our Future Lifestyle</h2>
+        <p>What kind of everyday life do you enjoy?</p>
+    </div>
+    <div class="choice-grid" id="lifestyleGrid"></div>
+</section>
+
+<!-- 16 HOBBIES -->
+<section class="section" id="hobbies">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 15</span>
+        <h2>Hobbies & Adventures</h2>
+        <p>Discover the things we might enjoy together.</p>
+    </div>
+    <div class="choice-grid" id="hobbyGrid"></div>
+</section>
+
+<!-- 17 QUALITIES POLL -->
+<section class="section poll-section" id="polls">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 16</span>
+        <h2>Your Ideal Partner ❤️</h2>
+        <p>Which qualities matter most to you?</p>
+    </div>
+    <div class="poll-box reveal">
+        <p class="poll-hint">Select as many as you like.</p>
+        <div id="qualitiesGrid" class="qualities-grid"></div>
+        <button class="primary-btn" id="saveQualities">
+            Save My Choices ♥
+        </button>
+    </div>
+</section>
+
+<!-- 18 RELATIONSHIP QUESTIONS -->
+<section class="section dark-section" id="questions">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 17</span>
+        <h2>Let's Understand Each Other</h2>
+        <p>There are no wrong answers.</p>
+    </div>
+    <div class="question-box reveal">
+        <label for="communication">What matters most in a relationship?</label>
+        <select id="communication">
+            <option value="">Choose an answer</option>
+            <option>Trust and honesty</option>
+            <option>Communication</option>
+            <option>Understanding</option>
+            <option>Respect and support</option>
+            <option>All of these</option>
+        </select>
+
+        <label for="future">How do you imagine your future?</label>
+        <select id="future">
+            <option value="">Choose an answer</option>
+            <option>Peaceful and simple</option>
+            <option>Full of travel and adventure</option>
+            <option>Career and family balance</option>
+            <option>Full of new experiences</option>
+        </select>
+
+        <label for="important">What is most important to you?</label>
+        <textarea id="important" placeholder="Write anything you would like to share..."></textarea>
+
+        <button class="primary-btn" id="saveQuestions">Save Answers ♥</button>
+    </div>
+</section>
+
+<!-- 19 FUN CHALLENGE -->
+<section class="section" id="fun">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 18</span>
+        <h2>A Little Fun Together 🎮</h2>
+        <p>Choose your dream weekend.</p>
+    </div>
+    <div class="choice-grid" id="weekendGrid"></div>
+</section>
+
+<!-- 20 WEDDING PLANNING -->
+<section class="section wedding-section" id="planning">
+    <div class="section-heading reveal">
+        <span class="eyebrow">CHAPTER 19</span>
+        <h2>Wedding Planning Ideas</h2>
+        <p>Dreams, ideas and possibilities. No decisions required now.</p>
+    </div>
+    <div class="planning-list">
+        <div>🌸 Wedding Flowers</div>
+        <div>💒 Wedding Venue</div>
+        <div>📸 Photography</div>
+        <div>🎵 Wedding Music</div>
+        <div>🍰 Wedding Cake</div>
+        <div>🍽️ Wedding Menu</div>
+        <div>🎊 Wedding Celebration</div>
+        <div>👨‍👩‍👧‍👦 Family Moments</div>
+    </div>
+</section>
+
+<!-- 21 FINAL MESSAGE -->
+<section class="final-section" id="final">
+    <div class="final-content reveal">
+        <div class="proposal-heart">♥</div>
+        <span class="eyebrow">THE END OF THIS LITTLE JOURNEY</span>
+        <h2>Our Future Is A Beautiful Possibility</h2>
+        <p>
+            This website is just a collection of dreams and ideas.
+            What matters most is what you genuinely feel and want.
+        </p>
+        <h3>With love, Sinan ❤️</h3>
+        <a href="#home" class="primary-btn">Explore Again ↑</a>
+    </div>
+</section>
+
+<footer>
+    <h2>Sinan <span>♥</span> Adhithya</h2>
+    <p>A little universe made with love.</p>
+    <p>Every dream begins with a conversation.</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
